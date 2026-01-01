@@ -1,0 +1,31 @@
+cat > .gitignore << 'EOF'
+# IDE
+.idea/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Build artifacts
+build*/
+dist/
+*.exe
+*.o
+*.obj
+*.pdb
+*.dll
+
+# Large / generated data
+*.csv
+*.bin
+*.tjsfdata
+*.tjsfadvanceddata
+
+# Archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+EOF
